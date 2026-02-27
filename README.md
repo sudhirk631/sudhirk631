@@ -1,16 +1,25 @@
-## Hi there 👋
+## Hi, I'm Sudhir Kumar
 
-<!--
-**sudhirk631/sudhirk631** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+##  About Me
+- Software professional with **25 years of experience**
+-  Specialized in **Data Engineering**, **Machine Learning**, **Agentic AI**
+-  Proven track record delivering robust solutions for complex business challenges
+-  Passionate about leveraging technology for data-driven insights & automation
+-  Interest in Quantum Computing 
 
-Here are some ideas to get you started:
+##  Expertise
+- **Data Engineering:** ETL pipelines, big data processing, cloud data architectures, real-time analytics
+- **Machine Learning:** Model development, deployment, MLOps, statistical analysis, feature engineering
+- **Programming Languages:** Python, SQL, Java
+- **Frameworks & Tools:** TensorFlow, Dataflow + Beam, Airflow, Docker, Kubernetes
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##  Current Interests
+- AI and ML in production environments
+- Cloud data platform (GCP)
+- Automated data pipelines and orchestration
+- Advanced analytics & predictive modeling
+- Agentic AI
+
+##  How to Reach Me
+- [LinkedIn](https://www.linkedin.com/in/sudhir-kum/)
+- Email: sudhir.kum2016@gmail.com
